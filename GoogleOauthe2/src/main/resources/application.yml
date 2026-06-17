@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/test_google_oauth2_db
+    username: root
+    password: admin
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jackson:
+    format:
+      date: dd MMM yyyy
+      time: HH:mm a
+      date-time: dd MMM yyyy hh:mm:ss a
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+
+jwt:
+  issuer: google-oauth2
+  lifespan: 86400        #1d
+  refreshLifeSpan: 259200
+  secret: d9BWfUetwZCwKxc1kIv4ZwC6RKAq7GEySz1MIvWFvOU
+
+server:
+  port: 8080
+  address: localhost
